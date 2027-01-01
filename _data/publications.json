@@ -1,5 +1,133 @@
 [	
 	{
+		"title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+		"authors": ["Eason Lai", "Xiandong Zou", "Yujia Hu", "Michael Sejr Schlichtkrull", "Wei Gao", "Rui Cao"],
+		"abstract": "Informational bias arises when media articles selectively include or emphasize facts to shape readers' interpretations. This poses risks for retrieval-augmented generation (RAG) systems: when retrieved articles present divergent political leanings, it remains unclear whether RAG systems exhibit selective bias by inheriting or amplifying informationally biased facts from particular sources. We introduce PoliFrameQA, a fact-level benchmark for analyzing informational bias in RAG-based question answering. Each question is paired with articles from different political leanings. For every leaning we obtain a reference answer grounded in that leaning's article alone, decompose it into atomic facts, and annotate which of those facts reflect informationally biased framing. To scale annotation, we propose a two-stage pipeline for identifying informationally biased facts. Experiments on RAG systems with open- and closed-source LLMs show that these systems inherit informational bias and selectively amplify bias from certain political leanings, while general bias mitigation methods yield no Pareto improvements in the coverage-bias trade-off.",
+		"venue": "EACL",
+		"year": 2027,
+		"link": "https://arxiv.org/abs/2611.38590",
+		"pdf": "https://arxiv.org/pdf/2611.38590",
+		"bibtex": "/download/poliframeqa.txt",
+		"code": "https://github.com/yblai/PoliFrameQA"
+	},
+	{
+		"title": "Multimodal Claim Extraction for Fact-Checking",
+		"authors": ["Joycelyn Teo", "Rui Cao", "Zhenyun Deng", "Zifeng Ding", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
+		"abstract": "Automated Fact-Checking (AFC) relies on claim extraction as a first step, yet existing methods largely overlook the multimodal nature of today's misinformation. Social media posts often combine short, informal text with images such as memes, screenshots, and photos, creating challenges that differ from both text-only claim extraction and well-studied multimodal tasks like image captioning or visual question answering. In this work, we present the first benchmark for multimodal claim extraction from social media, consisting of posts containing text and one or more images, annotated with gold-standard claims derived from real-world fact-checkers. We evaluate state-of-the-art multimodal LLMs (MLLMs) under a three-part evaluation framework (semantic alignment, faithfulness, and decontextualization) and find that baseline MLLMs struggle to model rhetorical intent and contextual cues. To address this, we introduce MICE, an intent-aware framework which shows improvements in intent-critical cases.",
+		"venue": "WASSA",
+		"year": 2026,
+		"link": "https://aclanthology.org/2026.wassa-1.22/",
+		"pdf": "https://aclanthology.org/2026.wassa-1.22.pdf",
+		"bibtex": "https://aclanthology.org/2026.wassa-1.22.bib",
+		"code": "https://github.com/jt9080/MMCE-Paper"
+	},
+	{
+		"title": "IYKYK: Using language models to decode extremist cryptolects",
+		"authors": ["Christine de Kock", "Arij Riabi", "Zeerak Talat", "Michael Sejr Schlichtkrull", "Pranava Madhyastha", "Eduard Hovy"],
+		"abstract": "Extremist groups develop complex in-group language, also referred to as cryptolects, to exclude or mislead outsiders. We investigate the ability of current language technologies to detect and interpret the cryptolects of two online extremist platforms. Evaluating eight models across six tasks, our results indicate that general purpose LLMs cannot consistently detect or decode extremist language. However, performance can be significantly improved by domain adaptation and specialised prompting techniques. These results provide important insights to inform the development and deployment of automated moderation technologies. We further develop and release novel labelled and unlabelled datasets, including 19.4M posts from extremist platforms and lexicons validated by human experts.",
+		"venue": "EACL",
+		"year": 2026,
+		"link": "https://aclanthology.org/2026.eacl-long.393/",
+		"pdf": "https://aclanthology.org/2026.eacl-long.393.pdf",
+		"bibtex": "https://aclanthology.org/2026.eacl-long.393.bib"
+	},
+	{
+		"title": "Ev2R: Evaluating Evidence Retrieval in Automated Fact-Checking",
+		"authors": ["Mubashara Akhtar", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
+		"abstract": "Current automated fact-checking (AFC) approaches typically evaluate evidence either implicitly via the predicted verdicts or through exact matches with predefined closed knowledge sources, such as Wikipedia. However, these methods are limited due to their reliance on evaluation metrics originally designed for other purposes and constraints from closed knowledge sources. In this work, we introduce Ev2R which combines the strengths of reference-based evaluation and verdict-level proxy scoring. Ev2R jointly assesses how well the evidence aligns with the gold references and how reliably it supports the verdict, addressing the shortcomings of prior methods. We evaluate Ev2R against three types of evidence evaluation approaches: reference-based, proxy-reference, and reference-less baselines. Assessments against human ratings and adversarial tests demonstrate that Ev2R consistently outperforms existing scoring approaches in accuracy and robustness. It achieves stronger correlation with human judgments and greater robustness to adversarial perturbations, establishing it as a reliable metric for evidence evaluation in AFC.",
+		"venue": "TACL",
+		"year": 2026,
+		"link": "https://aclanthology.org/2026.tacl-1.25/",
+		"pdf": "https://aclanthology.org/2026.tacl-1.25.pdf",
+		"bibtex": "https://aclanthology.org/2026.tacl-1.25.bib",
+		"code": "https://github.com/mubasharaak/fc-evidence-evaluation"
+	},
+	{
+		"title": "MEDIAREF: A Public Knowledge Store for Media Background Checks",
+		"authors": ["Benjamin Nichols", "Michael Sejr Schlichtkrull", "Nedjma Ousidhoum"],
+		"abstract": "LLM-based retrieval-augmented generation (RAG) is increasingly used for automated fact-checking (AFC) and related tasks. By grounding LLM outputs in retrieved evidence, RAG-based systems provide transparent justifications while allowing external information to be updated independently of the underlying model. However, existing approaches often assume retrieved evidence is reliable, although real-world information may be conflicting, outdated, and can originate from unreliable or biased sources. Recent work on source-critical reasoning addresses this challenge through media background checks (MBCs) (Schlichtkrull, 2024), which assess the credibility of evidence sources to support downstream fact verification. However, generating MBCs relies on costly proprietary search APIs, limiting reproducibility. To mitigate this issue, we introduce MEDIAREF, a publicly available knowledge store of web-sourced documents that enables reproducible, low-cost evaluation of MBC generation across 200 media sources. We describe a reproducible methodology for constructing and updating the collection, assess widely used LLMs on the MBC generation task, and demonstrate that MEDIAREF supports higher-quality MBC generation through both automatic and qualitative evaluation.",
+		"venue": "ArXiv",
+		"year": 2026,
+		"link": "https://arxiv.org/abs/2607.02383",
+		"pdf": "https://arxiv.org/pdf/2607.02383",
+		"bibtex": "/download/mediaref.txt",
+		"code": "https://github.com/nedjmaou/mediaref"
+	},
+	{
+		"title": "Reference-Free Evaluation of Reasoning in Open-Ended Question Answering",
+		"authors": ["Guneet Singh Kohli", "Yuxiang Zhou", "Michael Sejr Schlichtkrull", "Gregory E Dean", "Maria Liakata"],
+		"abstract": "AI-generated answers in high-stakes domains are often fluent but difficult to verify, especially when they contain multi-step reasoning rather than a single final answer. We propose a reasoning-based, reference-free framework for auditing LLM-generated outputs. The method decomposes a generated reasoning trace into segments, labels local premise-target relations using Natural Language Inference (NLI), and organizes these relations into a hypergraph. A deterministic backward AND-OR search then assigns segment-level audit labels that indicate how each segment is grounded within the generated response. We evaluate the framework in two settings: deductive mathematical reasoning with Hard2Verify, and open-ended medical reasoning with UroReason, a new physician-annotated benchmark of LLM reasoning traces from real clinical cases. Across these settings, our NLI-hypergraph audit provides a more reliable reference-free evaluation signal than direct LLM-as-judge baselines. In the clinical setting, state-of-the-art LLM judges often fail to identify problematic reasoning segments, over-accepting fluent but weakly grounded responses. Our results show that QA evaluation should account for how inferential relations compose across a reasoning trace, rather than relying only on final answers or LLMs as verifiers. UroReason will be made available through an API, and our code will be released as open source.",
+		"venue": "ArXiv",
+		"year": 2026,
+		"link": "https://arxiv.org/abs/2607.19678",
+		"pdf": "https://arxiv.org/pdf/2607.19678",
+		"bibtex": "/download/reference_free_reasoning.txt"
+	},
+	{
+		"title": "Pekka: MLLM-based Product Representation Learning with User Engagement Signals for E-Commerce",
+		"authors": ["Rui Yan", "Kevin Huang", "Miao Li", "Zhenyuan Liu", "Mina Ghashami", "Michael Sejr Schlichtkrull", "Miguel Arduengo", "Wenliang Gao", "Bella Shi", "Michael Du", "Fan Xia", "Zhaoheng Zheng", "I-Ta Lee", "Minghai Chen", "Yash Desai", "Rana Alkhoury Maroun", "Yugandhar Nanda", "Weijian Han", "Dongxin Liu", "Santiago Villa Fernandez", "Jack Wang", "Guang Yang", "Saurabh Gupta", "Moji Solgi", "Ben Schulte", "Deepak Chandra", "Damien Lefortier"],
+		"abstract": "Product embeddings underpin modern e-commerce systems, enabling search, recommendation and product discovery across vast and rapidly changing catalogs. Effective representations should capture signals from multimodal product content as well as user preferences expressed through shopping interactions. Existing approaches, however, largely optimize content similarity and often fail to model the behavioral relationships that drive real-world product relevance. Here we present Pekka, a generalizable product embedding framework that adapts pretrained multimodal large language models to e-commerce representation learning. Pekka combines the cross-modal understanding and broad world knowledge of multimodal foundation models with large-scale supervision from user engagement signals, yielding embeddings that bridge semantic understanding and shopping intent. To learn from noisy browsing logs, we develop a scalable two-stage curation pipeline that transforms raw session interactions into high-quality co-clicked product pairs for contrastive learning. Trained on these signals, Pekka substantially improves behavioral retrieval while transferring effectively across domains and tasks, including search ranking and cross-modal retrieval on unseen platforms. Across internal benchmarks, Pekka improves Recall@5 by 30% relative to a strong CLIP-based production baseline. On public benchmarks spanning behavioral retrieval, cross-modal retrieval, text-only search ranking and multimodal search ranking, Pekka achieves 42.3 nDCG@10 versus 24.5 for CLIP on ESCI, and attains the highest content retrieval quality on M5Product (89.9 R@1, surpassing both SigLIP2 and E5-V). These results demonstrate that Pekka's approach of grounding multimodal representations in user engagement signals yields scalable product embeddings that unify semantic understanding with behavioral relevance.",
+		"venue": "SIGIR Workshop on eCommerce",
+		"year": 2026,
+		"link": "https://ceur-ws.org/Vol-4250/#paper788",
+		"pdf": "https://ceur-ws.org/Vol-4250/paper788.pdf",
+		"bibtex": "/download/pekka.txt"
+	},
+	{
+		"title": "Pathways to Radicalisation: On Research for Online Radicalisation in Natural Language Processing and Machine Learning",
+		"authors": ["Zeerak Talat", "Michael Sejr Schlichtkrull", "Pranava Madhyastha", "Christine de Kock"],
+		"abstract": "Online communities play an integral part in communication for communication across the globe. Online communities that are known for extremist content. As a field of surveillance technologies, NLP and other ML fields hold particular promise for monitoring extremist communities that may turn violent. Such communities make use of a wide variety of modalities of communication, including textual posts on specialised fora, memes, videos, and podcasts. Furthermore, such communities undergo rapid linguistic evolution, thus presenting a challenge to machine learning technologies that quickly diverge from the data that are used. In this position, we argue that radicalisation is a nascent area for which machine learning is particularly apt. However, in addressing radicalisation research it is important that avoids falling into the temptation of focusing on prediction. We argue that such communities present a particular avenue for addressing key concerns with machine learning technologies: (1) temporal misalignment of models and (2) aligning and linking content across modalities.",
+		"venue": "WOAH",
+		"year": 2025,
+		"link": "https://aclanthology.org/2025.woah-1.25/",
+		"pdf": "https://aclanthology.org/2025.woah-1.25.pdf",
+		"bibtex": "https://aclanthology.org/2025.woah-1.25.bib"
+	},
+	{
+		"title": "AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web",
+		"authors": ["Rui Cao", "Zifeng Ding", "Zhijiang Guo", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
+		"abstract": "Textual claims are often accompanied by images to enhance their credibility and spread on social media, but this also raises concerns about the spread of misinformation. Existing datasets for automated verification of image-text claims remain limited, as they often consist of synthetic claims and lack evidence annotations to capture the reasoning behind the verdict. In this work, we introduce AVerImaTeC, a dataset consisting of 1,297 real-world image-text claims. Each claim is annotated with question-answer (QA) pairs containing evidence from the web, reflecting a decomposed reasoning regarding the verdict. We mitigate common challenges in fact-checking datasets such as contextual dependence, temporal leakage, and evidence insufficiency, via claim normalization, temporally constrained evidence annotation, and a two-stage sufficiency check. We assess the consistency of the annotation in AVerImaTeC via inter-annotator studies, achieving a kappa = 0.742 on verdicts and 74.7% consistency on QA pairs. We also propose a novel evaluation method for evidence retrieval and conduct extensive experiments to establish baselines for verifying image-text claims using open-web evidence.",
+		"venue": "NeurIPS",
+		"year": 2025,
+		"link": "https://papers.nips.cc/paper_files/paper/2025/hash/0695cbd1f85f54780e2b351db4252a97-Abstract-Datasets_and_Benchmarks_Track.html",
+		"pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0695cbd1f85f54780e2b351db4252a97-Paper-Datasets_and_Benchmarks_Track.pdf",
+		"bibtex": "/download/averimatec.txt",
+		"code": "https://github.com/abril4416/AVerImaTeC"
+	},
+	{
+		"title": "PledgeTracker: A System for Monitoring the Fulfilment of Pledges",
+		"authors": ["Yulong Chen", "Michael Sejr Schlichtkrull", "Zhenyun Deng", "David Corney", "Nasim Asl", "Joshua Salisbury", "Andrew Dudfield", "Andreas Vlachos"],
+		"abstract": "Political pledges reflect candidates' policy commitments, but tracking their fulfilment requires reasoning over incremental evidence distributed across multiple, dynamically updated sources. Existing methods simplify this task into a document classification task, overlooking its dynamic, temporal and multi-document nature. To address this issue, we introduce PledgeTracker, a system that reformulates pledge verification into structured event timeline construction. PledgeTracker consists of three core components: (1) a multi-step evidence retrieval module; (2) a timeline construction module and; (3) a fulfilment filtering module, allowing the capture of the evolving nature of pledge fulfilment and producing interpretable and structured timelines. We evaluate PledgeTracker in collaboration with professional fact-checkers in real-world workflows, demonstrating its effectiveness in retrieving relevant evidence and reducing human verification effort.",
+		"venue": "EMNLP System Demonstrations",
+		"year": 2025,
+		"link": "https://aclanthology.org/2025.emnlp-demos.64/",
+		"pdf": "https://aclanthology.org/2025.emnlp-demos.64.pdf",
+		"bibtex": "https://aclanthology.org/2025.emnlp-demos.64.bib",
+		"code": "https://huggingface.co/spaces/PledgeTracker/Pledge_Tracker"
+	},
+	{
+		"title": "Social Good or Scientific Curiosity? Uncovering the Research Framing Behind NLP Artefacts",
+		"authors": ["Eric Chamoun", "Nedjma Ousidhoum", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
+		"abstract": "Clarifying the research framing of NLP artefacts (e.g., models, datasets, etc.) is crucial to aligning research with practical applications. Recent studies manually analyzed NLP research across domains, showing that few papers explicitly identify key stakeholders, intended uses, or appropriate contexts. In this work, we propose to automate this analysis, developing a three-component system that infers research framings by first extracting key elements (means, ends, stakeholders), then linking them through interpretable rules and contextual reasoning. We evaluate our approach on two domains: automated fact-checking using an existing dataset, and hate speech detection for which we annotate a new dataset-achieving consistent improvements over strong LLM baselines. Finally, we apply our system to recent automated fact-checking papers and uncover three notable trends: a rise in vague or underspecified research goals, increased emphasis on scientific exploration over application, and a shift toward supporting human fact-checkers rather than pursuing full automation.",
+		"venue": "EMNLP",
+		"year": 2025,
+		"link": "https://aclanthology.org/2025.emnlp-main.1286/",
+		"pdf": "https://aclanthology.org/2025.emnlp-main.1286.pdf",
+		"bibtex": "https://aclanthology.org/2025.emnlp-main.1286.bib",
+		"code": "https://github.com/ericchamoun/NLP-Framing-Analysis"
+	},
+	{
+		"title": "Attacks by Content: Automated Fact-checking is an AI Security Issue",
+		"authors": ["Michael Sejr Schlichtkrull"],
+		"abstract": "When AI agents retrieve and reason over external documents, adversaries can manipulate the data they receive to subvert their behaviour. Previous research has studied indirect prompt injection, where the attacker injects malicious instructions. We argue that injection of instructions is not necessary to manipulate agents - attackers could instead supply biased, misleading, or false information. We term this an attack by content. Existing defenses, which focus on detecting hidden commands, are ineffective against attacks by content. To defend themselves and their users, agents must critically evaluate retrieved information, corroborating claims with external evidence and evaluating source trustworthiness. We argue that this is analogous to an existing NLP task, automated fact-checking, which we propose to repurpose as a cognitive self-defense tool for agents.",
+		"venue": "EMNLP",
+		"year": 2025,
+		"link": "https://aclanthology.org/2025.emnlp-main.431/",
+		"pdf": "https://aclanthology.org/2025.emnlp-main.431.pdf",
+		"bibtex": "https://aclanthology.org/2025.emnlp-main.431.bib",
+		"code": "https://github.com/MichSchli/AgentCogSec"
+	},
+	{
 		"title": "Document-level Claim Extraction and Decontextualisation for Fact-Checking",
 		"authors": ["Zhenyun Deng", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
 		"abstract": "Selecting which claims to check is a time-consuming task for human fact-checkers, especially from documents consisting of multiple sentences and containing multiple claims. However, existing claim extraction approaches focus more on identifying and extracting claims from individual sentences, e.g., identifying whether a sentence contains a claim or the exact boundaries of the claim within a sentence. In this paper, we propose a method for document-level claim extraction for fact-checking, which aims to extract check-worthy claims from documents and decontextualise them so that they can be understood out of context. Specifically, we first recast claim extraction as extractive summarization in order to identify central sentences from documents, then rewrite them to include necessary context from the originating document through sentence decontextualisation. Evaluation with both automatic metrics and a fact-checking professional shows that our method is able to extract check-worthy claims from documents at a higher rate than previous work, while also improving evidence retrieval.",
@@ -32,6 +160,27 @@
 		"bibtex": "/download/mbc.txt",
 		"code": "https://github.com/MichSchli/MediaBackgroundChecks",
 		"poster": "/download/MBC_Poster.pdf"
+	},
+	{
+		"title": "Decompose and Leverage Preferences from Expert Models for Improving Trustworthiness of MLLMs",
+		"authors": ["Rui Cao", "Yuming Jiang", "Michael Sejr Schlichtkrull", "Andreas Vlachos"],
+		"abstract": "Multimodal Large Language Models (MLLMs) can enhance trustworthiness by aligning with human preferences. As human preference labeling is laborious, recent works employ evaluation models for assessing MLLMs' responses, using the model-based assessments to automate preference dataset construction. This approach, however, faces challenges with MLLMs' lengthy and compositional responses, which often require diverse reasoning skills that a single evaluation model may not fully possess. Additionally, most existing methods rely on closed-source models as evaluators. To address limitations, we propose DecompGen, a decomposable framework that uses an ensemble of open-sourced expert models. DecompGen breaks down each response into atomic verification tasks, assigning each task to an appropriate expert model to generate fine-grained assessments. The DecompGen feedback is used to automatically construct our preference dataset, DGPref. MLLMs aligned with DGPref via preference learning show improvements in trustworthiness, demonstrating the effectiveness of DecompGen.",
+		"venue": "ArXiv",
+		"year": 2024,
+		"link": "https://arxiv.org/abs/2411.13697",
+		"pdf": "https://arxiv.org/pdf/2411.13697",
+		"bibtex": "/download/decompgen.txt",
+		"code": "https://github.com/abril4416/DGPref"
+	},
+	{
+		"title": "Multimodal Automated Fact-Checking: A Survey",
+		"authors": ["Mubashara Akhtar", "Michael Sejr Schlichtkrull", "Zhijiang Guo", "Oana Cocarascu", "Elena Simperl", "Andreas Vlachos"],
+		"abstract": "Misinformation is often conveyed in multiple modalities, e.g. a miscaptioned image. Multimodal misinformation is perceived as more credible by humans, and spreads faster than its text-only counterparts. While an increasing body of research investigates automated fact-checking (AFC), previous surveys mostly focus on text. In this survey, we conceptualise a framework for AFC including subtasks unique to multimodal misinformation. Furthermore, we discuss related terms used in different communities and map them to our framework. We focus on four modalities prevalent in real-world fact-checking: text, image, audio, and video. We survey benchmarks and models, and discuss limitations and promising directions for future research.",
+		"venue": "Findings of EMNLP",
+		"year": 2023,
+		"link": "https://aclanthology.org/2023.findings-emnlp.361/",
+		"pdf": "https://aclanthology.org/2023.findings-emnlp.361.pdf",
+		"bibtex": "https://aclanthology.org/2023.findings-emnlp.361.bib"
 	},
 	{
 		"title": "AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web",
