@@ -1,0 +1,9 @@
+@misc{cao2024decompgen,
+  title={{Decompose and Leverage Preferences from Expert Models for Improving Trustworthiness of MLLMs}},
+  author={Rui Cao and Yuming Jiang and Schlichtkrull, Michael Sejr and Andreas Vlachos},
+  year={2024},
+  eprint={2411.13697},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2411.13697}
+}
