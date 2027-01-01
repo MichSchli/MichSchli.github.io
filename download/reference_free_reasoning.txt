@@ -1,0 +1,9 @@
+@misc{kohli2026referencefree,
+  title={{Reference-Free Evaluation of Reasoning in Open-Ended Question Answering}},
+  author={Guneet Singh Kohli and Yuxiang Zhou and Schlichtkrull, Michael Sejr and Gregory E Dean and Maria Liakata},
+  year={2026},
+  eprint={2607.19678},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2607.19678}
+}

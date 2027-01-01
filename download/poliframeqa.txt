@@ -1,0 +1,11 @@
+@inproceedings{lai2027poliframeqa,
+  title={{Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources}},
+  author={Eason Lai and Xiandong Zou and Yujia Hu and Schlichtkrull, Michael Sejr and Wei Gao and Rui Cao},
+  year={2027},
+  booktitle={Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics},
+  note={To appear},
+  eprint={2611.38590},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2611.38590}
+}

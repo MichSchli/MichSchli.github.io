@@ -1,0 +1,9 @@
+@misc{nichols2026mediaref,
+  title={{MEDIAREF: A Public Knowledge Store for Media Background Checks}},
+  author={Benjamin Nichols and Schlichtkrull, Michael Sejr and Nedjma Ousidhoum},
+  year={2026},
+  eprint={2607.02383},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2607.02383}
+}

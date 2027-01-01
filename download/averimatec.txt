@@ -1,0 +1,9 @@
+@inproceedings{cao2025averimatec,
+  title={{AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web}},
+  author={Rui Cao and Zifeng Ding and Zhijiang Guo and Schlichtkrull, Michael Sejr and Andreas Vlachos},
+  year={2025},
+  booktitle={Advances in Neural Information Processing Systems 38, Datasets and Benchmarks Track},
+  pages={4890--4923},
+  doi={10.52202/085713-0154},
+  url={https://arxiv.org/abs/2505.17978}
+}
