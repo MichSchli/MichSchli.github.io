@@ -1,10 +1,9 @@
 # Site/SEO settings
-email: michael.sejr@gmail.com
 permalink: /:year/:month/:day/:title/
 google_analytics: 
 
 title: Michael Sejr Schlichtkrull
-description: Personal website for Michael Schlichtkrull, PhD candidate at the University of Amsterdam.
+description: Personal website for Michael Schlichtkrull, working on large language models and representation learning at Meta.
 url: "michschli.github.io"
 baseurl: ""
 twitter_username: michael_sejr
