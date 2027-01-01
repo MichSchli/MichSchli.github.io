@@ -1,6 +1,6 @@
 @inproceedings{yan2026pekka,
   title={{Pekka: MLLM-based Product Representation Learning with User Engagement Signals for E-Commerce}},
-  author={Rui Yan and Kevin Huang and Miao Li and Zhenyuan Liu and Mina Ghashami and Schlichtkrull, Michael Sejr and Miguel Arduengo and Wenliang Gao and Bella Shi and Michael Du and Fan Xia and Zhaoheng Zheng and I-Ta Lee and Minghai Chen and Yash Desai and Rana Alkhoury Maroun and Yugandhar Nanda and Weijian Han and Dongxin Liu and Santiago Villa Fernandez and Jack Wang and Guang Yang and Saurabh Gupta and Moji Solgi and Ben Schulte and Deepak Chandra and Damien Lefortier},
+  author={Rui Yan and Kevin Huang and Miao Li and Zhenyuan Liu and Mina Ghashami and Schlichtkrull, Michael Sejr and Miguel Arduengo and Wenliang Gao and Bella Shi and Michael Du and Fan Xia and Zhaoheng Zheng and I-Ta Lee and Minghai Chen and Yash Desai and Rana Alkhoury Maroun and Yugandhar Nanda and Weijian Han and Dongxin Liu and Santiago Villa Fernandez and Jack Wang and Guang Yang and Amit Jaspal and Saurabh Gupta and Moji Solgi and Ben Schulte and Deepak Chandra and Damien Lefortier},
   year={2026},
   booktitle={Proceedings of the ACM SIGIR Workshop on eCommerce 2026},
   series={CEUR Workshop Proceedings},
