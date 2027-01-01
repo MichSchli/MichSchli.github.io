@@ -34,26 +34,46 @@ Custom classes:
 }
 
 .social-list {
-  weight: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  float: left;
-  text-align: center;
 }
 
 .social-list li {
-  display: inline-block;
   font-size: 2.5em;
+  line-height: 1;
   padding: 0.2em;
 
+  // Scales with the window so that all the logos stay on one line
   @media (min-width: $mq-md) {
-    font-size: 4em;
-    padding: 0.5em;
+    font-size: unquote("min(4em, 4.2vw)");
+    padding: 0.4em;
   }
 }
 
 .social-list a {
   display: inline-block;
   font-size: 100%;
+}
+
+.x-logo {
+  display: block;
+  position: relative;
+  top: 0.04em;
+  height: 0.95em;
+  width: 0.95em;
+  fill: currentColor;
+}
+
+// Shrinks the headline on narrow screens so that it stays on one line
+.previews__container span {
+  font-size: unquote("min(1em, 3.8vw)");
+  white-space: nowrap;
+
+  @media (min-width: $mq-md) {
+    font-size: unquote("min(1em, 1.85vw)");
+  }
 }
 
 .about-portrait-box {
